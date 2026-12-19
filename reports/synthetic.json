@@ -1,0 +1,213 @@
+{
+  "source": "synthetic.py only, XAUUSD-like USD, 0.10 spread, all quotes tradable",
+  "rule": "Highest defined PF, then lowest absolute DD, then reference",
+  "earlier": [
+    {
+      "window": [
+        1736164800000,
+        1736164860000
+      ],
+      "warmup": {
+        "tick_count": 65001,
+        "first_msc": 1736099799000,
+        "last_msc": 1736164799000,
+        "bars": 100,
+        "partial_count": 0,
+        "ready": true
+      },
+      "live_ticks": 440,
+      "first": 1736164800000,
+      "last": 1736164847851,
+      "completed_total": 104,
+      "ready": true,
+      "bounds": [
+        50,
+        500
+      ],
+      "short": 14,
+      "long": 100,
+      "delay_ms": 218,
+      "settings": {
+        "deposit": 10000,
+        "leverage": 400,
+        "contract": 100,
+        "tick_size": 0.01,
+        "commission": 0,
+        "swap_long": 0,
+        "swap_short": 0,
+        "levels": 8,
+        "block_flow": true,
+        "lots": 0.01,
+        "min_lots": 0.01,
+        "lot_step": 0.01,
+        "max_lots": 100,
+        "max_exposure": 0.34,
+        "max_drawdown": 0.2,
+        "max_spread": 0.5,
+        "stop_distance": 0,
+        "freeze_distance": 0,
+        "spacing": 0.25,
+        "trail_start": 0.5,
+        "trail_distance": 0.25,
+        "trail_step": 0.05,
+        "volatility_limit": 2.0,
+        "center_buy": false,
+        "upper_buy_stop": false,
+        "lower_sell_stop": false
+      },
+      "results": {
+        "profit_factor": 0.0,
+        "net_profit": -22.3799999999992,
+        "trade_count": 9,
+        "max_equity_drawdown": 22.3799999999992,
+        "max_equity_drawdown_pct": 0.22379999999999622,
+        "peak_exposure_lots": 0.09,
+        "peak_committed_lots": 0.17,
+        "grid_breaks": 1,
+        "grid_break_losses": 22.3799999999992,
+        "ending_equity": 9977.62,
+        "open_positions": 0,
+        "pending_orders": 0,
+        "in_flight": 0
+      }
+    },
+    {
+      "window": [
+        1736164800000,
+        1736164860000
+      ],
+      "warmup": {
+        "tick_count": 65001,
+        "first_msc": 1736099799000,
+        "last_msc": 1736164799000,
+        "bars": 100,
+        "partial_count": 0,
+        "ready": true
+      },
+      "live_ticks": 440,
+      "first": 1736164800000,
+      "last": 1736164847851,
+      "completed_total": 104,
+      "ready": true,
+      "bounds": [
+        50,
+        500
+      ],
+      "short": 14,
+      "long": 100,
+      "delay_ms": 218,
+      "settings": {
+        "deposit": 10000,
+        "leverage": 400,
+        "contract": 100,
+        "tick_size": 0.01,
+        "commission": 0,
+        "swap_long": 0,
+        "swap_short": 0,
+        "levels": 8,
+        "block_flow": true,
+        "lots": 0.01,
+        "min_lots": 0.01,
+        "lot_step": 0.01,
+        "max_lots": 100,
+        "max_exposure": 0.34,
+        "max_drawdown": 0.2,
+        "max_spread": 0.5,
+        "stop_distance": 0,
+        "freeze_distance": 0,
+        "spacing": 0.3,
+        "trail_start": 0.5,
+        "trail_distance": 0.25,
+        "trail_step": 0.05,
+        "volatility_limit": 2.0,
+        "center_buy": false,
+        "upper_buy_stop": false,
+        "lower_sell_stop": false
+      },
+      "results": {
+        "profit_factor": 0.0,
+        "net_profit": -27.27000000000089,
+        "trade_count": 9,
+        "max_equity_drawdown": 27.270000000000437,
+        "max_equity_drawdown_pct": 0.2727000000000035,
+        "peak_exposure_lots": 0.09,
+        "peak_committed_lots": 0.17,
+        "grid_breaks": 1,
+        "grid_break_losses": 27.27000000000089,
+        "ending_equity": 9972.73,
+        "open_positions": 0,
+        "pending_orders": 0,
+        "in_flight": 0
+      }
+    }
+  ],
+  "later": {
+    "window": [
+      1736769600000,
+      1736769660000
+    ],
+    "warmup": {
+      "tick_count": 65001,
+      "first_msc": 1736704599000,
+      "last_msc": 1736769599000,
+      "bars": 100,
+      "partial_count": 0,
+      "ready": true
+    },
+    "live_ticks": 440,
+    "first": 1736769600000,
+    "last": 1736769647851,
+    "completed_total": 105,
+    "ready": true,
+    "bounds": [
+      50,
+      500
+    ],
+    "short": 14,
+    "long": 100,
+    "delay_ms": 218,
+    "settings": {
+      "deposit": 10000,
+      "leverage": 400,
+      "contract": 100,
+      "tick_size": 0.01,
+      "commission": 0,
+      "swap_long": 0,
+      "swap_short": 0,
+      "levels": 8,
+      "block_flow": true,
+      "lots": 0.01,
+      "min_lots": 0.01,
+      "lot_step": 0.01,
+      "max_lots": 100,
+      "max_exposure": 0.34,
+      "max_drawdown": 0.2,
+      "max_spread": 0.5,
+      "stop_distance": 0,
+      "freeze_distance": 0,
+      "spacing": 0.25,
+      "trail_start": 0.5,
+      "trail_distance": 0.25,
+      "trail_step": 0.05,
+      "volatility_limit": 2.0,
+      "center_buy": false,
+      "upper_buy_stop": false,
+      "lower_sell_stop": false
+    },
+    "results": {
+      "profit_factor": 0.26978818283162936,
+      "net_profit": -13.100000000001273,
+      "trade_count": 9,
+      "max_equity_drawdown": 13.970000000001164,
+      "max_equity_drawdown_pct": 0.13969371378289575,
+      "peak_exposure_lots": 0.09,
+      "peak_committed_lots": 0.17,
+      "grid_breaks": 1,
+      "grid_break_losses": 17.940000000000964,
+      "ending_equity": 9986.9,
+      "open_positions": 0,
+      "pending_orders": 0,
+      "in_flight": 0
+    }
+  }
+}
